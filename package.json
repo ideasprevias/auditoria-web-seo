@@ -1,0 +1,12 @@
+{
+  "name": "auditoria-web-seo-gemini",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Auditoría Web y SEO — El Arquitecto de Decisiones (Gemini)",
+  "scripts": {
+    "dev:server": "cd server && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "cd server && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build"
+  }
+}
